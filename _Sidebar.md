@@ -1,3 +1,5 @@
+* test
+
 <ul>
   <li> [Home](https://github.com/Vlammar/Affectop/wiki)  </li>
   <li> [Configuration](https://github.com/Vlammar/Affectop/wiki/Configuration)  </li>
