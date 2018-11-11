@@ -1,6 +1,6 @@
 <ul>
   <li>
-[Home](Home)
+[https://github.com/Vlammar/Affectop/wiki](Home)
   </li>
   <li>
   </li>
