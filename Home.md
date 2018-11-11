@@ -1,3 +1,7 @@
+
+![Logo](https://cdn.discordapp.com/attachments/495629912481464330/511152606593155083/logo.png)
+
+
 Bienvenue sur le wiki du projet Affectop.
 
 
