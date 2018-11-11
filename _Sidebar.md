@@ -1,4 +1,4 @@
-* test
+* [Home](https://github.com/Vlammar/Affectop/wiki)
 
 <ul>
   <li> [Home](https://github.com/Vlammar/Affectop/wiki)  </li>
