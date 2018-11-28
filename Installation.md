@@ -1,3 +1,2 @@
-How to
-
+Installation:
 Dépendances 
