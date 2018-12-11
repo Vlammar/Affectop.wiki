@@ -24,10 +24,10 @@ Donne les droits de groupe à tomcat
 Mise à jour de jdk  
 ```$ sudo update-java-alternatives -l```  
 
-Changer la ligne Environment=JAVA_HOME=   par la path vers la version de jdk par exemple /usr/lib/jvm/java-1.11.0-openjdk-amd64
-```$ sudo nano /etc/systemd/system/tomcat.service```
-Recharger le deamon
-```$ sudo systemctl daemon-reload```
+Changer la ligne Environment=JAVA_HOME=   par la path vers la version de jdk par exemple /usr/lib/jvm/java-1.11.0-openjdk-amd64  
+```$ sudo nano /etc/systemd/system/tomcat.service```  
+Recharger le deamon  
+```$ sudo systemctl daemon-reload```  
 Démarrer le service Tomcat
 ```$ sudo systemctl start tomcat```
 Vérifier si le status est running
