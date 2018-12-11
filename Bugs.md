@@ -1,6 +1,6 @@
 ## Bug majeur
 - Upload depuis la page prof d'un fichier .xlsx retourne une IOexception (access denied)
-- 
+- Problème de path  avec le fichier test.xlsx
 
 ## Bug mineur
 - Nom ou Prénom ou adresse mail élève trop long provoque des erreurs dû à la taille fixée pour ces champs dans la base
