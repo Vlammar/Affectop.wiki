@@ -39,3 +39,10 @@ Tomcat utilise le port :8080
 Vérifier si l'accès est possible
 ```http://server_domain_or_IP:8080```
 ```$ sudo systemctl enable tomcat```
+
+## Installation de mysql
+````$ sudo apt-get install mysql-server```
+Démarrer mysql
+````$ systemctl start mysql```
+Autoriser le lancement de mysql au reboot
+```$ systemctl enable mysql```
