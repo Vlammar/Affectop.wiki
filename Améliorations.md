@@ -4,3 +4,9 @@ Voici la liste d'amélioration possibles:
 - Améliorer la gestion de la base notamment en supprimant les données redondantes et en utilisant des jointures au lieu de Select imbriqués.
 - Créer une factory pour tagChecker, actuellement une suite de if avec une liste de tags valides (suppression d'un problème OCP) 
 - Générer les résultats sous la forme d'un fichier markdown pour les convertir en pdf, pour cela pandoc+latex faire pandoc file.md -s -o file.pdf, créer un script exécutant la commande
+- Revoir la charte graphique du site.
+- Trouver une solution plus élégante pour la réalisation des voeux.
+- Améliorer l'algorithme de sélection (si possible)
+
+-Corriger les bugs majeurs de la version actuelle
+ 
