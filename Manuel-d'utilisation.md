@@ -6,7 +6,8 @@ Après avoir reçu un mail avec un token unique attribué, l'étudiant arrivera 
 
 
 ## Manuel d'utilisation pour les professeurs : 
-Après avoir reçu un mail avec un token unique attribué, l'enseignant arrivera sur la page d'accueil du site réservée aux enseignants. L'enseignant concerné devra alors fournir une liste d'élèves sous forme d'un fichier XLS qui devra respecter le format suivant : 
+Après avoir reçu un mail avec un token unique attribué, l'enseignant arrivera sur la page d'accueil du site réservée aux enseignants. L'enseignant concerné devra alors fournir une liste d'élèves sous forme d'un fichier XLS qui devra respecter le format suivant: 
+ 
 _Nom | Prenom | Carte | Etape | Nom de l'étape | VET | Année | Courriel_
 
 Une fois la liste d'élèves ajoutée, il passera à la page suivante où il devra ajouter les options en spécifiant le nombre de groupes de l'option concernée, le nom de l'option, une description de l'option, ainsi que le mail de l'enseignant responsable de l'option.
