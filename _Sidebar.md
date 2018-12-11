@@ -1,7 +1,0 @@
-* [Home](https://github.com/Vlammar/Affectop/wiki)
-* [Configuration](https://github.com/Vlammar/Affectop/wiki/Configuration)
-  * [Installation](https://github.com/Vlammar/Affectop/wiki/Installation)
-  * [Usage]()
-    * [Tutorial mode]()
-    * [Init mode]()
-    * [Command line modifiers]()
