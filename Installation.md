@@ -10,19 +10,19 @@ Prérequis:
 ```$ curl -O <adresse du tar.gz>```
 
 Installation de tomcat dans /opt/tomcat
-```$ sudo mkdir /opt/tomcat```
-```$ sudo tar xzvf <nom du fichier>.tar.gz -C /opt/tomcat --strip-components=1```
+```$ sudo mkdir /opt/tomcat```  
+```$ sudo tar xzvf <nom du fichier>.tar.gz -C /opt/tomcat --strip-components=1```  
 
-Mise à jour des permissions
-```$ cd /opt/tomcat```
-Donne les droits de groupe à tomcat
-```$ sudo chgrp -R tomcat /opt/tomcat```
-```$ sudo chmod -R g+r conf```
-```$ sudo chmod g+x conf```
-```$ sudo chown -R tomcat webapps/ work/ temp/ logs/```
+Mise à jour des permissions  
+```$ cd /opt/tomcat```  
+Donne les droits de groupe à tomcat  
+```$ sudo chgrp -R tomcat /opt/tomcat```  
+```$ sudo chmod -R g+r conf```  
+```$ sudo chmod g+x conf```  
+```$ sudo chown -R tomcat webapps/ work/ temp/ logs/```  
 ### Systemd service file
-Mise à jour de jdk
-```$ sudo update-java-alternatives -l```
+Mise à jour de jdk  
+```$ sudo update-java-alternatives -l```  
 
 Changer la ligne Environment=JAVA_HOME=   par la path vers la version de jdk par exemple /usr/lib/jvm/java-1.11.0-openjdk-amd64
 ```$ sudo nano /etc/systemd/system/tomcat.service```
