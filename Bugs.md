@@ -1,8 +1,8 @@
-##Bug majeur
+## Bug majeur
 - Upload depuis la page prof d'un fichier .xlsx retourne une IOexception (access denied)
 - 
 
-##Bug mineur
+## Bug mineur
 - Nom ou Prénom ou adresse mail élève trop long provoque des erreurs dû à la taille fixée pour ces champs dans la base
 - Si le fichier xlsx passé en argument ne respecte pas l'ordre du template va provoquer une exception à la lecture.
 -
